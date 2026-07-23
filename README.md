@@ -43,7 +43,7 @@ Todo-List-Manager/
 4. Run the program:
 
 ```bash
-python todo.py
+python3 todo.py
 ```
 
 ## 📋 Menu
